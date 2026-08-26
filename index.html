@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>로그인 - Admin</title>
+</head>
+<body>
+
+    <main class="login">
+        <aside>
+            <p>local</p>
+            <h1>Admin</h1>
+            <p>운영자 계정으로 로그인하세요.</p>
+        </aside>
+        
+        <section>
+            <form novalidate>
+                <div>
+                    <label for="email">이메일</label>
+                    <input type="email" id="email" autocomplete="username" required autofocus/>
+                    <p id="emailError" aria-live="polite"></p>
+                </div>
+
+                <div>
+                    <label for="password">비밀번호</label>
+                    <input type="password" id="password" autocomplete="current-password" required />
+                    <p id="passwordError" aria-live="polite"></p>
+                </div>
+
+                <p id="formError" role="alert"></p>
+
+                <button type="submit" id="submitBtn">
+                    로그인
+                </button>
+            </form>
+        </section>
+        
+    </main>
+</body>
+</html>

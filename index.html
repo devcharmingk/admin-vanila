@@ -2,37 +2,38 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>로그인 - Admin</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/login.css">
 </head>
-<body>
+<body class="login-page">
 
     <main class="login">
-        <aside>
-            <p>local</p>
-            <h1>Admin</h1>
-            <p>운영자 계정으로 로그인하세요.</p>
+        <aside class="login__brand">
+            <p class="login__env">local</p>
+            <h1 class="login__title">Admin</h1>
+            <p class="login__desc">운영자 계정으로 로그인하세요.</p>
         </aside>
         
-        <section>
-            <form novalidate>
-                <div>
-                    <label for="email">이메일</label>
-                    <input type="email" id="email" autocomplete="username" required autofocus/>
-                    <p id="emailError" aria-live="polite"></p>
+        <section class="login__panel">
+            <form class="login__form" id="loginForm" novalidate>
+                <div class="field">
+                    <label class="field__label" for="email">이메일</label>
+                    <input class="field__input" type="email" id="email" autocomplete="username" required autofocus/>
+                    <p class="field__error" id="emailError" aria-live="polite"></p>
                 </div>
 
-                <div>
-                    <label for="password">비밀번호</label>
-                    <input type="password" id="password" autocomplete="current-password" required />
-                    <p id="passwordError" aria-live="polite"></p>
+                <div class="field">
+                    <label class="field__label" for="password">비밀번호</label>
+                    <input class="field__input" type="password" id="password" autocomplete="current-password" required />
+                    <p class="field__error" id="passwordError" aria-live="polite"></p>
                 </div>
 
-                <p id="formError" role="alert"></p>
+                <p class="login__form-error" id="formError" role="alert"></p>
 
-                <button type="submit" id="submitBtn">
+                <button class="btn btn--primary" type="submit" id="submitBtn">
                     로그인
                 </button>
             </form>
